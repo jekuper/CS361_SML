@@ -1,0 +1,37 @@
+Standard ML of New Jersey [Version 110.99.8; 32-bit; April 25, 2025]
+- stdIn:3.23 Warning: calling polyEqual
+val concat = fn : ''a list * ''a list -> ''a list
+val it = [1,2,3] : int list
+val it = [1,2,3,4,5] : int list
+val it = [1,2] : int list
+val it = [1,2] : int list
+stdIn:9.1-9.14 Warning: type vars not generalized because of
+   value restriction are instantiated to dummy types (X1,X2,...)
+val it = [] : ?.X1 list
+val it = true : bool
+val it = [1,2,3] : int list
+stdIn:14.8 Warning: calling polyEqual
+val length = fn : ''a list -> int
+val it = 3 : int
+val it = 4 : int
+val it = 0 : int
+val it = 3 : int
+val doubleall = fn : int list -> int list
+val it = [2,6,10,14] : int list
+stdIn:27.8 Warning: calling polyEqual
+val reverse = fn : ''a list -> ''a list
+val it = [3,2,1] : int list
+stdIn:30.1-30.12 Warning: type vars not generalized because of
+   value restriction are instantiated to dummy types (X1,X2,...)
+val it = [] : ?.X1 list
+val it = false : bool
+val it = false : bool
+val it = true : bool
+val isEmpty = fn : 'a list -> bool
+val it = true : bool
+val it = false : bool
+val it = false : bool
+val it = 0 : int
+val it = ["c","b","a"] : string list
+val it = [] : int list
+- 
