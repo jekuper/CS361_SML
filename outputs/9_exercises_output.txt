@@ -1,0 +1,16 @@
+Standard ML of New Jersey [Version 110.99.8; 32-bit; April 25, 2025]
+- val it = (3,4.5) : int * real
+val g = fn : int * real -> int
+val it = 7 : int
+val it = [true,false] : bool list
+val it = [[true],[false,true],[]] : bool list list
+val f = fn : int * real -> real
+val it = 3 : real
+val it = 1 : real
+val fib = fn : int -> int
+val it = 89 : int
+val addFive = fn : int list -> int list
+val it = [6,7,8] : int list
+val addFiveMap = fn : int list -> int list
+val it = [6,7,8] : int list
+- 
