@@ -1,0 +1,63 @@
+Standard ML of New Jersey [Version 110.99.8; 32-bit; April 25, 2025]
+- val it = true : bool
+val it = "nine" : string
+val it = 3 : int
+val it = 1.5 : real
+val it = #"c" : char
+val it = (1.2,7) : real * int
+val it = [1,2,3] : int list
+val it = fn : 'a -> 'a
+stdIn:12.15 Warning: calling polyEqual
+val it = fn : ''a * ''a -> bool
+val it = true : bool
+val it = [] : 'a list
+val it = [] : 'a list
+val it = 1 : int
+val it = [2,3] : int list
+val it = [1] : int list
+val it = [1,2,3] : int list
+val it = true : bool
+val f1 = fn : bool -> int
+val it = 0 : int
+val it = 1 : int
+val it = 1 : int
+val f2 = fn : int * 'a -> 'a list list
+val it = [] : string list list
+val it = [["a"],["a"]] : string list list
+val it = [[2.5],[2.5]] : real list list
+val sum = fn : int list -> int
+val it = 0 : int
+val it = 6 : int
+val it = 12 : int
+val sum2 = fn : int list -> int
+val it = 0 : int
+val it = 6 : int
+val it = 12 : int
+val fact = fn : int -> int
+val it = 6 : int
+val it = 1 : int
+val it = 720 : int
+val length = fn : 'a list -> int
+val it = 2 : int
+val it = 1 : int
+val it = 0 : int
+stdIn:65.24 Warning: calling polyEqual
+val lengthEq = fn : ''a list -> int
+val it = 3 : int
+stdIn:71.8 Warning: calling polyEqual
+val apply = fn : (''a -> 'b) * ''a list -> 'b list
+val isZero = fn : int -> bool
+val it = [false,false,false] : bool list
+val it = [true,false,true] : bool list
+val it = [false,false,false] : bool list
+datatype 'a BinaryTree = bt of 'a * 'a BinaryTree * 'a BinaryTree | btempty
+val inorder = fn : 'a BinaryTree -> 'a list
+val preorder = fn : 'a BinaryTree -> 'a list
+val postorder = fn : 'a BinaryTree -> 'a list
+val t1 = bt (1,btempty,btempty) : int BinaryTree
+val t2 = bt (2,bt (3,btempty,btempty),bt (4,btempty,btempty)) : int BinaryTree
+val it = [3,2,4] : int list
+val it = [2,3,4] : int list
+val it = [3,4,2] : int list
+val it = [1] : int list
+- 
