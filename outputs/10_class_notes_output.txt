@@ -1,0 +1,46 @@
+Standard ML of New Jersey [Version 110.99.8; 32-bit; April 25, 2025]
+- val it = 6 : int
+val it = 1 : real
+val it = true : bool
+val it = 0 : int
+val it = 1 : int
+val double = fn : real -> real
+val it = 6 : real
+val it = 1 : real
+val it = ~3 : real
+val minInt = fn : int * int -> int
+val min = fn : real * real -> real
+val it = 4 : int
+val it = 1.5 : real
+val it = 3 : real
+val it = ~1 : real
+val sum = fn : int -> int
+val it = 55 : int
+val it = 0 : int
+val it = 5050 : int
+val sum_list = fn : int list -> int
+val it = 0 : int
+val it = 10 : int
+val it = 10 : int
+val filter_even = fn : int list -> int list
+val it = [] : int list
+val it = [2,4,6] : int list
+val it = [] : int list
+val f = fn : int -> int
+val it = [5,5,5] : int list
+val it = [1,5,1] : int list
+val it = fn : int list -> int list
+val fAll = fn : int list -> int list
+val it = [] : int list
+datatype 'a BinaryTree = bt of 'a * 'a BinaryTree * 'a BinaryTree | btempty
+val lookup = fn : int BinaryTree * int -> bool
+val it = btempty : 'a BinaryTree
+val small = bt (5,bt (3,btempty,btempty),bt (8,btempty,btempty))
+  : int BinaryTree
+val it = true : bool
+val it = false : bool
+val it = true : bool
+val notBst = bt (2,bt (3,btempty,btempty),bt (4,btempty,btempty))
+  : int BinaryTree
+val it = false : bool
+- 
