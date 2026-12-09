@@ -1,0 +1,7 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 1_socrates.pl
+% [1/4] socrates:socrates_is_mortal ................. passed (0.007 sec)
+% [2/4] socrates:plato_not_known .................... passed (0.000 sec)
+% [3/4] socrates:who_is_mortal ...................... passed (0.000 sec)
+% [4/4] socrates:unify_gives_socrates ............... passed (0.000 sec)
+Exit code: 0
