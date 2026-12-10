@@ -1,0 +1,9 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 3_royal_family.pl
+% [1/6] royal_family:vict..ndparent_of_george5 ...... passed (0.009 sec)
+% [2/6] royal_family:grandchildren_of_victoria ...... passed (0.000 sec)
+% [3/6] royal_family:grandparents_of_george6 ........ passed (0.000 sec)
+% [4/6] royal_family:not_grandparent ................ passed (0.000 sec)
+% [5/6] royal_family:parent_is_not_grandparent ...... passed (0.000 sec)
+% [6/6] royal_family:all_pairs_count ................ passed (0.000 sec)
+Exit code: 0
