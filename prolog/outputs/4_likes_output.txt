@@ -1,0 +1,8 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 4_likes.pl
+% [1/5] likes:people_mary_likes ..................... passed (0.008 sec)
+% [2/5] likes:who_likes_mary ........................ passed (0.000 sec)
+% [3/5] likes:ground_fact ........................... passed (0.000 sec)
+% [4/5] likes:not_symmetric ......................... passed (0.000 sec)
+% [5/5] likes:closed_world .......................... passed (0.000 sec)
+Exit code: 0
