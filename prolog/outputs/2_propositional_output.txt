@@ -1,0 +1,7 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 2_propositional.pl
+% [1/4] propositional:goal_c ........................ passed (0.007 sec)
+% [2/4] propositional:subgoal_a ..................... passed (0.000 sec)
+% [3/4] propositional:subgoals_e_f_b ................ passed (0.000 sec)
+% [4/4] propositional:not_c_fails ................... passed (0.000 sec)
+Exit code: 0
