@@ -1,0 +1,12 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 5_arithmetic.pl
+% [1/9] arithmetic:is_assignment .................... passed (0.009 sec)
+% [2/9] arithmetic:sin_pi_half ...................... passed (0.000 sec)
+% [3/9] arithmetic:functions ........................ passed (0.000 sec)
+% [4/9] arithmetic:log_exp .......................... passed (0.000 sec)
+% [5/9] arithmetic:random_in_range .................. passed (0.009 sec)
+% [6/9] arithmetic:comparisons ...................... passed (0.000 sec)
+% [7/9] arithmetic:compare_false .................... passed (0.000 sec)
+% [8/9] arithmetic:type_checks ...................... passed (0.000 sec)
+% [9/9] arithmetic:type_check_false ................. passed (0.000 sec)
+Exit code: 0
