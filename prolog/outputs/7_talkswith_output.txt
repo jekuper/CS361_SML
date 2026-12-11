@@ -1,0 +1,8 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 7_talkswith.pl
+% [1/5] talkswith:bob_allen ......................... passed (0.009 sec)
+% [2/5] talkswith:who_talks_with_allen .............. passed (0.000 sec)
+% [3/5] talkswith:mary_bob .......................... passed (0.000 sec)
+% [4/5] talkswith:not_with_self ..................... passed (0.000 sec)
+% [5/5] talkswith:all_pairs ......................... passed (0.000 sec)
+Exit code: 0
