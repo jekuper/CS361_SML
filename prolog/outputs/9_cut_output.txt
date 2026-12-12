@@ -1,0 +1,11 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 9_cut.pl
+% [1/8] cut:f_zero_one_answer ....................... passed (0.007 sec)
+% [2/8] cut:f_other ................................. passed (0.000 sec)
+% [3/8] cut:f_negative .............................. passed (0.000 sec)
+% [4/8] cut:f_zero_five ............................. passed (0.000 sec)
+% [5/8] cut:bsort_slide ............................. passed (0.000 sec)
+% [6/8] cut:bsort_one_answer ........................ passed (0.000 sec)
+% [7/8] cut:bsort_edge_cases ........................ passed (0.000 sec)
+% [8/8] cut:bsort_matches_msort ..................... passed (0.000 sec)
+Exit code: 0
