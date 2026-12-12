@@ -1,0 +1,13 @@
+SWI-Prolog version 11.0.2 for x64-win64
+File: 8_lists.pl
+% [1/10] lists:list_patterns ........................ passed (0.010 sec)
+% [2/10] lists:builtins ............................. passed (0.000 sec)
+% [3/10] lists:member1_head ......................... passed (0.000 sec)
+% [4/10] lists:member1_last ......................... passed (0.000 sec)
+% [5/10] lists:member1_missing ...................... passed (0.000 sec)
+% [6/10] lists:member1_empty ........................ passed (0.000 sec)
+% [7/10] lists:member1_enumerates ................... passed (0.000 sec)
+% [8/10] lists:append1_slide ........................ passed (0.000 sec)
+% [9/10] lists:append1_empty ........................ passed (0.000 sec)
+% [10/10] lists:append1_splits ...................... passed (0.000 sec)
+Exit code: 0
